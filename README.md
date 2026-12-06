@@ -1,2 +1,2 @@
-# ai_masters_ml_hw1
+# HW1 ML course
 This repository for HW1.
